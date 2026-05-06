@@ -1,0 +1,18 @@
+{
+    "data": [
+        {
+            "path": "/index",
+            "name": "home",
+            "component": "/system/appManage/index",
+            "meta": {
+                "icon": "",
+                "title": "应用管理",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+            }
+        }
+    ]
+}
